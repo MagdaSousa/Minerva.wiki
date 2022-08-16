@@ -1,1 +1,0 @@
-Segue a estrutura de pastas e componentes
