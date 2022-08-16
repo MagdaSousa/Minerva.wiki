@@ -5,6 +5,8 @@ _Annual percentage growth rate of GDP at market prices based on constant local c
 _Taxa de crescimento percentual anual do PIB a preços de mercado com base em moeda local constante. Os agregados são baseados em dólares americanos constantes de 2010. O PIB é a soma do valor bruto agregado por todos os produtores residentes na economia mais quaisquer impostos sobre os produtos e menos quaisquer subsídios não incluídos no valor dos produtos. É calculado sem fazer deduções por depreciação de bens fabricados ou por esgotamento e degradação de recursos naturais._
 
 
+O(s dados em questão são relacionados ao PIB e alimentam as seguintes métricas apresentadoas no site fonte: [GDP](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG)
+
 **Siglas e sua descrição:**
 
 Country Code | Region
