@@ -1,0 +1,1 @@
+Aqui ficaram os conceitos utilizados para a modelagem do projeto
