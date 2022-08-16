@@ -5,7 +5,17 @@ _Annual percentage growth rate of GDP at market prices based on constant local c
 _Taxa de crescimento percentual anual do PIB a preços de mercado com base em moeda local constante. Os agregados são baseados em dólares americanos constantes de 2010. O PIB é a soma do valor bruto agregado por todos os produtores residentes na economia mais quaisquer impostos sobre os produtos e menos quaisquer subsídios não incluídos no valor dos produtos. É calculado sem fazer deduções por depreciação de bens fabricados ou por esgotamento e degradação de recursos naturais._
 
 
-O(s dados em questão são relacionados ao PIB e alimentam as seguintes métricas apresentadoas no site fonte: [GDP](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG)
+Os dados em questão são relacionados ao PIB e alimentam as seguintes métricas apresentadoas no site fonte: [GDP](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG)
+
+Descrição Metadados
+
+Nome| Descrição
+-- | --
+Low income (LIC)| Low income group aggregate. Low-income economies are those in which 2021 GNI per capita was $1,085 or less.
+Lower middle income (LMC)|Lower middle income group aggregate. Lower-middle-income economies are those in which 2021 GNI per capita was between $1,086 and $4,255.
+Upper middle income (UMC)|Upper middle income group aggregate. Upper-middle-income economies are those in which 2021 GNI per capita was between $4,256 and $13,205.
+High income (HIC)| High income group aggregate. High-income economies are those in which 2021 GNI per capita was more than $13,205.
+
 
 **Siglas e sua descrição:**
 
