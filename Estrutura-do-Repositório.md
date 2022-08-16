@@ -1,0 +1,1 @@
+Segue a estrutura do repositório
