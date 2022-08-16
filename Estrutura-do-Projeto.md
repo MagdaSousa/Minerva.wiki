@@ -1,1 +1,0 @@
-Neste item incluirei a estrutura do projeto, pastas, funcionalidades entre outros
