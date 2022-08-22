@@ -19,8 +19,8 @@ Nome da cidade | Codigo referente a cidade | Nome do indicador que está sendo a
 MOdelagem inicial(prototipo)
 
 # Diagrama Conceitual:
-![image](https://user-images.githubusercontent.com/55951781/184798882-e6e3f89e-f560-44ad-a24d-62f2b1cb715a.png)
-
+![image](https://user-images.githubusercontent.com/55951781/185832862-d6229528-d73c-47db-a9ad-cb5e91befc7c.png)
 # Diagrama Logico:
-![image](https://user-images.githubusercontent.com/55951781/184797869-3115f28b-9f7d-48c9-813f-c2c6f6bc7c4a.png)
+<falta incluir
 # Modelo Físico :
+![image](https://user-images.githubusercontent.com/55951781/185830380-a764149b-3b53-4f6f-b579-7100932e0205.png)
