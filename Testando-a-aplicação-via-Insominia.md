@@ -57,6 +57,16 @@ Ao finalizar a carga, você poderá abrir o banco de dados local e conseguirá v
 
 
 
+Rota: Consulta do PIB dos países por região (ordem alfabética). input: Região
+
+GET http://127.0.0.1:8000/api/gdp/region/<nome da região>, conforme lista: [regiões](https://github.com/MagdaSousa/Minerva/wiki/Glossario)
+
+![image](https://user-images.githubusercontent.com/55951781/187000477-007fae7d-dd19-454b-9750-6c104986b687.png)
+
+
+
+
+
 
 
 
