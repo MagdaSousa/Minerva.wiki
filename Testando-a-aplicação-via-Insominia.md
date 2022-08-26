@@ -1,4 +1,4 @@
-- item 1- Após rodar o comando para cirar a mimagem docker, vc dever baixar o insominia, e rodar em primeiro lugar a rota para popular a base de dados:
+- item 1- Após rodar o comando para  criar a imagem docker,  você deve baixar o insôminia [link](https://insomnia.rest/download), e rodar em primeiro lugar a rota para popular a base de dados:
 
 Rota utilizada: http://127.0.0.1:8000/   
 ![finalizando a carga](https://user-images.githubusercontent.com/55951781/186998440-b4806a90-4fdf-4fbd-9472-e743d9f00e16.jpg)
@@ -30,7 +30,7 @@ Ao finalizar a carga, você poderá abrir o banco de dados local e conseguirá v
 ` Rota : Disponibiliza Todos os dados relacionados a um país informado (indicadores e descrição,`
 `com exceção da coluna SpecialNotes). input: Nome ou código do país`
 
-` **GET ** http://127.0.0.1:8000/gdp/rate/country/<nome_ou_codigo_do_pais> `   
+` **GET **  http://127.0.0.1:8000/api/gdp/country/<nome_ou_codigo_do_pais> `   
  Segue lista com os nomes e codigos disponíveis : [Países]{https://github.com/MagdaSousa/Minerva/wiki/Glossario)
 
 **Execução:**
