@@ -3,6 +3,7 @@ passo 1- Após clonar o repositório e rodar o comando docker-compose up, você 
 
 
 Rotas disponíveis:
+Atenção, deve ser executada antes das outras, para que o carregamento dos dados seja feito
 - Rota que fará a ingestão dos dados do excel para a base:
 ![image](https://user-images.githubusercontent.com/55951781/186852660-807e5e69-63f3-4a0e-b595-50f345f246e2.png)
 -
