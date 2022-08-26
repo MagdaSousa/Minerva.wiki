@@ -30,11 +30,11 @@ Ao finalizar a carga, você poderá abrir o banco de dados local e conseguirá v
 ` Rota : Disponibiliza Todos os dados relacionados a um país informado (indicadores e descrição,`
 `com exceção da coluna SpecialNotes). input: Nome ou código do país`
 
-` **GET **  http://127.0.0.1:8000/api/gdp/country/<nome_ou_codigo_do_pais> `   
+` **GET **  http://127.0.0.1:8000/api/gdp/country/<nome_ou_codigo_do> `   
  Segue lista com os nomes e codigos disponíveis : [Países]{https://github.com/MagdaSousa/Minerva/wiki/Glossario)
 
 **Execução:**
-![image](https://user-images.githubusercontent.com/55951781/186999469-6284abed-2607-45bf-8821-707ceb1ed0dc.png)
+![image](https://user-images.githubusercontent.com/55951781/187004814-62ae1908-9e09-4103-8b54-98bb8f6a85bb.png)
 
 
 
@@ -51,7 +51,7 @@ Ao finalizar a carga, você poderá abrir o banco de dados local e conseguirá v
     `como parâmetro na API.`
 
 
-**GET** http://127.0.0.1:8000/api/gdp/rank/<periodo inicial>&<periodo final>
+**GET** http://127.0.0.1:8000/api/gdp/rank/<periodo inicial> & <periodo final>
 ![image](https://user-images.githubusercontent.com/55951781/187000211-dd7900a6-2022-4e61-9973-636541f69956.png)
 
 
